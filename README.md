@@ -1,3 +1,9 @@
+## 👤 Identificação do Aluno
+
+Lucas Gomes Silva 
+Matrícula: 26127993
+
+
 # 📊 TechInova - Painel de Linha de Produção
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
