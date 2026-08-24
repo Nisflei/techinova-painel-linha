@@ -28,7 +28,9 @@ depois: return leitura * 9 / 5 + 32
 **O que voce esperava ver no `git status` e o que apareceu:**
 
 **Depois do push, alguem que clonar o repositorio ainda consegue ler a chave?
-Responda em duas linhas, explicando o motivo:**
+Responda em duas linhas, explicando o motivo:*## M3
+
+Sim, ainda é possível ver a chave, pois ela permanece no histórico de commits.*
 
 ---
 
@@ -36,9 +38,9 @@ Responda em duas linhas, explicando o motivo:**
 
 **O que significavam os marcadores que apareceram dentro do arquivo:**
 
-- `<<<<<<<` :
-- `=======` :
-- `>>>>>>>` :
+- `<<<<<<<` : indica a versão atual
+- `=======` : separa as mudanças
+- `>>>>>>>` : indica a versão da outra branch
 
 **Qual pedaco veio de quem, e qual titulo voces decidiram manter:**
 
