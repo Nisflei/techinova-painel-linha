@@ -24,11 +24,19 @@
 
 ---
 
+<!-- Nome: GUSTAVO MASCHETTE DOS SANTOS -->
+<!--Matrícula: 314-->
+
+## Alertas
+
+---
+
 ## 🚀 Visão Geral
 
 O **Painel de Linha TechInova** foi projetado para transformar dados brutos do chão de fábrica em insights visuais claros e acionáveis. Através de dashboards intuitivos exibidos em monitores industriais ou dispositivos móveis, gestores e operadores conseguem acompanhar a produtividade, paradas de linha, eficiência global de equipamentos (OEE) e metas diárias instantaneamente.
 
 ### 🎯 Objetivos do Sistema:
+
 - **Exibição em Tempo Real:** Atualizações contínuas de metas vs. produção realizada.
 - **Redução de Downtime:** Identificação rápida de gargalos e paradas de linha não planejadas.
 - **Gestão à Vista (Andon):** Sinalização visual clara de alertas e estados operacionais.
@@ -75,5 +83,5 @@ Antes de iniciar, certifique-se de ter instalado em sua máquina:
 1. **Clone o Repositório:**
 
    ```bash
-   git clone [https://github.com/Nisflei/techinova-painel-linha.git](https://github.com/Nisflei/techinova-painel-linha.git)
+   git clone https://github.com/Nisflei/techinova-painel-linha.git
    cd techinova-painel-linha
